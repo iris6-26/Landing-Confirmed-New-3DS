@@ -2,7 +2,7 @@
 
 用 **L / R** 分别控制火箭两侧的推力。穿过岩缝，避开炮火，把两只支架稳稳停在发光的平台上。保持约两秒，看到「着陆成功」就能过关。
 
-**[下载 v5 正式版](https://github.com/iris6-26/Landing-Confirmed-New-3DS/releases/tag/v5)**　·　[校验值](SHA256SUMS.txt)　·　[反馈问题](https://github.com/iris6-26/Landing-Confirmed-New-3DS/issues)
+**[下载 v5 正式版](https://github.com/iris6-26/Landing-Confirmed-New-3DS/releases/tag/v5)**　·　[观看双屏演示](https://www.bilibili.com/video/BV1zb2vzAE8H/)　·　[校验值](SHA256SUMS.txt)　·　[反馈问题](https://github.com/iris6-26/Landing-Confirmed-New-3DS/issues)
 
 | 1-17　交火 | 3-04　戈尔迪之结 | 关卡编辑器 |
 | :---: | :---: | :---: |
